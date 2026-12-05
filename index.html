@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mahа 3D Studio — portofolio profesional karya 3D Blender, environment, arsitektur, dan karakter.">
+<title>MAHA — Mahа 3D Studio — Professional 3D Artist Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0e13;--panel:#131923;--gold:#8eb8e8;--cream:#edf2f8;--muted:#9aa7b7;--line:rgba(142,184,232,.22)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:Manrope,Arial,sans-serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:radial-gradient(#8eb8e8 0.55px,transparent .55px);background-size:25px 25px;mask-image:linear-gradient(to bottom,black,transparent 75%);z-index:-1}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{font-family:Manrope,Arial,sans-serif;letter-spacing:.19em;color:var(--gold);font-size:17px}.navlinks{display:flex;gap:30px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#c5c0b5}.navlinks a:hover{color:var(--gold)}
+.hero{min-height:610px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:55px;padding:72px 0 85px}
+.eyebrow{color:var(--gold);font-size:10px;letter-spacing:.32em;text-transform:uppercase}
+h1{font-family:Manrope,Arial,sans-serif;font-size:clamp(42px,6.2vw,76px);font-weight:500;line-height:1.12;margin:22px 0;letter-spacing:.015em}
+h1 span{color:var(--gold);display:block}.intro{max-width:480px;color:var(--muted);font-size:14px;line-height:2}
+.actions{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap}.btn{padding:14px 21px;border:1px solid var(--gold);font-size:10px;letter-spacing:.17em;text-transform:uppercase;transition:.25s}.btn.primary{background:var(--gold);color:#101111}.btn:hover{background:#c5e0ff;color:#111}
+.hero-art{height:440px;position:relative;border:1px solid var(--line);background:linear-gradient(145deg,rgba(142,184,232,.16),transparent 45%),linear-gradient(30deg,#131c29,#1c2b3d 55%,#101722);overflow:hidden}
+.hero-art:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,#090b0d 100%),repeating-linear-gradient(120deg,transparent 0 38px,rgba(142,184,232,.05) 39px 40px)}
+.arch{position:absolute;left:50%;bottom:30px;transform:translateX(-50%);width:62%;height:78%;border:2px solid rgba(142,184,232,.55);border-bottom:0;border-radius:48% 48% 0 0/34% 34% 0 0;box-shadow:0 0 50px rgba(142,184,232,.12),inset 0 0 45px rgba(142,184,232,.08)}
+.arch:before{content:"";position:absolute;inset:18px 18px 0;border:1px solid rgba(142,184,232,.28);border-bottom:0;border-radius:48% 48% 0 0/34% 34% 0 0}
+.orb{position:absolute;width:95px;height:95px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#d9eaff,#7ca8d8 38%,#263c58 70%,transparent 72%);left:50%;top:23%;transform:translateX(-50%);filter:drop-shadow(0 0 35px rgba(221,177,103,.45))}
+.art-caption{position:absolute;left:24px;bottom:20px;font-family:Manrope,Arial,sans-serif;color:var(--gold);font-size:11px;letter-spacing:.22em}
+.section{padding:75px 0}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:30px;gap:20px}.section h2{font:600 clamp(28px,4vw,42px) Manrope,Arial,sans-serif;margin:12px 0 0}.section-note{font-size:12px;color:var(--muted);max-width:320px;line-height:1.8}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 24px}.filter{background:transparent;border:1px solid var(--line);color:#aaa99f;padding:9px 14px;font:10px Manrope;letter-spacing:.1em;cursor:pointer}.filter.active,.filter:hover{background:var(--gold);color:#111;border-color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.project{background:var(--panel);border:1px solid rgba(255,255,255,.07);cursor:pointer;transition:.3s;overflow:hidden}.project:hover{transform:translateY(-5px);border-color:var(--line)}
+.thumb{height:230px;position:relative;overflow:hidden;background:linear-gradient(135deg,#29312c,#111719)}.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:.5s}.project:hover img{transform:scale(1.04)}
+.thumb .placeholder{position:absolute;inset:0;display:grid;place-items:center;color:rgba(222,193,143,.55);font:600 12px Manrope;letter-spacing:.2em;background:radial-gradient(ellipse at 50% 65%,rgba(142,184,232,.2),transparent 55%),linear-gradient(135deg,#29312c,#111719)}
+.project-info{padding:18px 18px 20px}.project-info small{color:var(--gold);font-size:9px;letter-spacing:.2em;text-transform:uppercase}.project-info h3{font:600 18px Manrope;margin:9px 0}.project-info p{font-size:11px;color:var(--muted);line-height:1.7;margin:0}
+.about{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:linear-gradient(110deg,rgba(142,184,232,.07),transparent 65%);padding:62px 0}
+.about-inner{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.about h2{font:600 36px Manrope;margin:12px 0}.about p{color:var(--muted);font-size:13px;line-height:2}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{border:1px solid var(--line);padding:20px}.fact strong{display:block;font:700 19px Manrope;color:var(--gold);margin-bottom:8px}.fact span{font-size:10px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
+.contact{text-align:center;padding:90px 0}.contact h2{font:600 clamp(30px,4vw,46px) Manrope;margin:15px 0}.contact p{color:var(--muted);font-size:13px;line-height:1.8;margin:0 auto 28px;max-width:480px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:#77786f;font-size:10px;letter-spacing:.1em;display:flex;justify-content:space-between;gap:15px}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:10;padding:30px;align-items:center;justify-content:center}.modal.show{display:flex}.modal-box{width:min(900px,100%);background:#101416;border:1px solid var(--line);padding:18px;position:relative}.modal img{width:100%;max-height:65vh;object-fit:contain;background:#080a0b}.modal h3{font:600 20px Manrope;color:var(--gold);margin:15px 0 5px}.modal p{font-size:12px;color:var(--muted)}.close{position:absolute;right:12px;top:8px;background:none;border:0;color:white;font-size:28px;cursor:pointer}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:55px 0}.hero-art{height:330px}.grid{grid-template-columns:repeat(2,1fr)}.about-inner{grid-template-columns:1fr;gap:30px}}
+@media(max-width:540px){.wrap{width:min(100% - 30px,1160px)}nav{height:68px}.navlinks{gap:13px;font-size:9px}.brand{font-size:13px}.grid{grid-template-columns:1fr}.thumb{height:220px}.section{padding:55px 0}.section-head{display:block}.section-note{margin-top:15px}footer{display:block;line-height:2.2}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<nav><a class="brand" href="#">MAHA / 3D STUDIO</a><div class="navlinks"><a href="#work">Karya</a><a href="#about">Tentang</a><a href="#contact">Kontak</a></div></nav>
+</header>
+<main>
+<section class="hero wrap">
+<div><div class="eyebrow">Independent 3D Artist · Blender</div><h1>Creating <span>Visual Worlds.</span></h1><p class="intro">Selamat datang di Mahа 3D Studio, portofolio karya 3D yang berfokus pada environment, arsitektur, karakter, material, dan visual storytelling menggunakan Blender.</p><div class="actions"><a class="btn primary" href="#work">Jelajahi Karya</a><a class="btn" href="#about">Tentang Saya</a></div></div>
+<div class="hero-art" aria-label="Ilustrasi abstrak gerbang fantasy"><div class="orb"></div><div class="arch"></div><div class="art-caption">3D MODELING · LIGHTING · RENDERING</div></div>
+</section>
+<section class="section wrap" id="work">
+<div class="section-head"><div><div class="eyebrow">Selected works</div><h2>Galeri Proyek 3D</h2></div><p class="section-note">Pilihan karya 3D modeling, environment design, arsitektur, karakter, dan hasil render.</p></div>
+<div class="filters"><button class="filter active" data-filter="all">SEMUA</button><button class="filter" data-filter="environment">ENVIRONMENT</button><button class="filter" data-filter="architecture">ARSITEKTUR</button><button class="filter" data-filter="character">KARAKTER</button></div>
+<div class="grid" id="projectGrid">
+<article class="project" data-category="environment" data-title="Hutan Fantasy" data-desc="Environment hutan fantasy dengan suasana cinematic."><div class="thumb"><div class="placeholder">PROJECT 01</div></div><div class="project-info"><small>Environment · Blender</small><h3>Hutan Fantasy</h3><p>Tambahkan render hutan terbaikmu di sini.</p></div></article>
+<article class="project" data-category="architecture" data-title="Istana Kerajaan" data-desc="Desain istana fantasy dengan inspirasi ornamen ukiran Bali."><div class="thumb"><div class="placeholder">PROJECT 02</div></div><div class="project-info"><small>Architecture · Blender</small><h3>Istana Kerajaan</h3><p>Arsitektur fantasy dengan detail ukiran.</p></div></article>
+<article class="project" data-category="environment" data-title="Reruntuhan Kuno" data-desc="Scene reruntuhan kuno dengan pencahayaan dan atmosfer dramatis."><div class="thumb"><div class="placeholder">PROJECT 03</div></div><div class="project-info"><small>Environment · Blender</small><h3>Reruntuhan Kuno</h3><p>Bangun suasana dunia kuno yang misterius.</p></div></article>
+<article class="project" data-category="character" data-title="Karakter Donghua" data-desc="Karakter fantasy bergaya Donghua dengan sentuhan desain Bali."><div class="thumb"><div class="placeholder">PROJECT 04</div></div><div class="project-info"><small>Character · Blender</small><h3>Karakter Donghua</h3><p>Karakter dan kostum dengan ornamen pilihan.</p></div></article>
+<article class="project" data-category="architecture" data-title="Gerbang Kerajaan" data-desc="Gerbang megah sebagai bagian dari worldbuilding kerajaan."><div class="thumb"><div class="placeholder">PROJECT 05</div></div><div class="project-info"><small>Architecture · Blender</small><h3>Gerbang Kerajaan</h3><p>Gerbang utama menuju dunia fantasy.</p></div></article>
+<article class="project" data-category="environment" data-title="Danau Mistis" data-desc="Scene danau dengan air, kabut, dan cahaya cinematic."><div class="thumb"><div class="placeholder">PROJECT 06</div></div><div class="project-info"><small>Environment · Blender</small><h3>Danau Mistis</h3><p>Eksplorasi air, kabut, dan pencahayaan.</p></div></article>
+</div>
+</section>
+<section class="about" id="about"><div class="wrap about-inner"><div><div class="eyebrow">About the artist</div><h2>Di balik setiap dunia, ada cerita.</h2><p>Mahа 3D Studio adalah ruang untuk menampilkan eksplorasi dan karya 3D menggunakan Blender. Fokus pada modeling, environment design, komposisi, material, lighting, dan rendering.</p></div><div class="facts"><div class="fact"><strong>BLENDER</strong><span>Software utama</span></div><div class="fact"><strong>3D ART</strong><span>Fokus karya</span></div><div class="fact"><strong>FANTASY</strong><span>Inspirasi visual</span></div><div class="fact"><strong>CINEMATIC</strong><span>Gaya presentasi</span></div></div></div></section>
+<section class="contact wrap" id="contact"><div class="eyebrow">Get in touch</div><h2>Mari terhubung.</h2><p>Untuk kolaborasi, pertanyaan, atau melihat karya dan proses kreatif terbaru, kunjungi Instagram saya.</p><a class="btn primary" href="https://www.instagram.com/nvmeshbreaker__/" target="_blank" rel="noopener">@nvmeshbreaker__</a></section>
+</main>
+<footer class="wrap"><span>© <span id="year"></span> MAHA 3D STUDIO · PORTFOLIO</span><span>MADE WITH BLENDER & IMAGINATION</span></footer>
+<div class="modal" id="modal"><div class="modal-box"><button class="close" aria-label="Tutup">&times;</button><img id="modalImg" alt=""><h3 id="modalTitle"></h3><p id="modalDesc"></p></div></div>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');document.querySelectorAll('.project').forEach(card=>{card.style.display=btn.dataset.filter==='all'||card.dataset.category===btn.dataset.filter?'':'none'})}));
+const modal=document.getElementById('modal');
+document.querySelectorAll('.project').forEach(card=>card.addEventListener('click',()=>{const img=card.querySelector('img');document.getElementById('modalImg').src=img?img.src:'';document.getElementById('modalImg').style.display=img?'block':'none';document.getElementById('modalTitle').textContent=card.dataset.title;document.getElementById('modalDesc').textContent=card.dataset.desc;modal.classList.add('show')}));
+document.querySelector('.close').addEventListener('click',()=>modal.classList.remove('show'));modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('show')});
+</script>
+</body></html>
